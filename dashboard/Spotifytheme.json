@@ -1,0 +1,68 @@
+{
+  "name": "Spotify Dark Theme",
+  "dataColors": [
+    "#1DB954",
+    "#1ED760",
+    "#FFFFFF",
+    "#B3B3B3",
+    "#535353",
+    "#2E77D0",
+    "#E91429",
+    "#F59B23"
+  ],
+  "background": "#191414",
+  "foreground": "#FFFFFF",
+  "tableAccent": "#1DB954",
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#211C1C" } },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": { "solid": { "color": "#2E2828" } },
+            "radius": 8
+          }
+        ],
+        "title": [
+          {
+            "fontColor": { "solid": { "color": "#FFFFFF" } },
+            "fontSize": 13,
+            "fontFamily": "Segoe UI Semibold"
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": { "solid": { "color": "#191414" } },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "card": {
+      "*": {
+        "labels": [
+          {
+            "color": { "solid": { "color": "#1DB954" } },
+            "fontSize": 26
+          }
+        ],
+        "categoryLabels": [
+          {
+            "color": { "solid": { "color": "#B3B3B3" } },
+            "fontSize": 11
+          }
+        ]
+      }
+    }
+  }
+}

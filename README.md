@@ -472,6 +472,7 @@ All Songs Feature Avg = SWITCH(SELECTEDVALUE(HitFeatureList[Feature]), "Danceabi
 2. Download the two datasets into `data/` (see above).
 3. Open `dashboard/Spotify_PowerBI.pbix`.
 4. If Power BI cannot find the files, go to **Home → Transform data → Data source settings**, point both sources to your local `data/` folder, then **Refresh**.
+5. Don't forget to import the theme file from the folder dashboard if needed (View - import theme - select the spotify theme json file)
 
 ## Limitations
 
